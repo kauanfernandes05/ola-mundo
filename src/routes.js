@@ -3,7 +3,7 @@ import Inicio from "./pagina/Inicio";
 import SobreMim from "./pagina/sobreMim";
 import Menu from "./componentes/Menu";
 
-function App() {
+function AppRoutes() {
  return (
   <BrowserRouter>
       <Menu />
@@ -11,10 +11,9 @@ function App() {
         <Route path="/" element={<Inicio />}/>
         <Route path="/sobremim" element={<SobreMim />}/>
         <Route path="*" element={<div>Página não encontrada</div>} />
-
       </Routes>
   </BrowserRouter>
  )
 }
 
-export default App;
+export default AppRoutes;
