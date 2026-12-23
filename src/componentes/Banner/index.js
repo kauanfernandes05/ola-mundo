@@ -21,6 +21,7 @@ export default function Banner(){
                         className={styles.circuloColorido}
                         src={circuloColorido} 
                         aria-hidden={true}
+                        alt="circulo colorido"
                     />
                     <img
                         className={styles.minhaFoto}

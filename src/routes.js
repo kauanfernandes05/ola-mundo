@@ -1,17 +1,25 @@
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+import Rodape from "componentes/Rodape";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Menu from "./componentes/Menu";
+import PaginaPadrao from "./componentes/PaginaPadrao"
 import Inicio from "./pagina/Inicio";
 import SobreMim from "./pagina/sobreMim";
-import Menu from "./componentes/Menu";
 
 function AppRoutes() {
  return (
   <BrowserRouter>
       <Menu />
+
       <Routes>
-        <Route path="/" element={<Inicio />}/>
-        <Route path="/sobremim" element={<SobreMim />}/>
+         <Route path="/" element={<PaginaPadrao />}>
+            <Route path="/" element={<Inicio />}/>
+            <Route path="/sobremim" element={<SobreMim />}/>
+         </Route>
+        
         <Route path="*" element={<div>Página não encontrada</div>} />
       </Routes>
+
+      <Rodape />
   </BrowserRouter>
  )
 }
