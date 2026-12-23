@@ -1,15 +1,16 @@
 import styles from './Menu.module.css'
+import MenuLink from '../MenuLink';
 
 export default function Menu(){
     return (
         <header>
             <nav className={styles.navegacao}>
-                <a className={styles.link} href="/">
-                    Inicío
-                </a>
-                <a className={styles.link} href="/sobremim">
-                    Sobre Mim
-                </a>   
+                <MenuLink to="/">
+                    Início
+                </MenuLink>
+                <MenuLink to="/sobremim">
+                    Sobre mim 
+                </MenuLink>
             </nav>
         </header>
     )
