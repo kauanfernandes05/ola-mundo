@@ -5,6 +5,7 @@ import PaginaPadrao from "./componentes/PaginaPadrao"
 import Inicio from "./pagina/Inicio";
 import SobreMim from "./pagina/sobreMim";
 import Post from "./pagina/Post";
+import NaoEncontrada from "pagina/NaoEncontrada";
 
 function AppRoutes() {
  return (
@@ -18,7 +19,7 @@ function AppRoutes() {
             <Route path="/posts/:id" element={<Post />} />
          </Route>
         
-        <Route path="*" element={<div>Página não encontrada</div>} />
+        <Route path="*" element={<NaoEncontrada />} />
       </Routes>
 
       <Rodape />
