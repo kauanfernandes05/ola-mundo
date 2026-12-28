@@ -4,6 +4,7 @@ import Menu from "./componentes/Menu";
 import PaginaPadrao from "./componentes/PaginaPadrao"
 import Inicio from "./pagina/Inicio";
 import SobreMim from "./pagina/sobreMim";
+import Post from "./pagina/Post";
 
 function AppRoutes() {
  return (
@@ -14,6 +15,7 @@ function AppRoutes() {
          <Route path="/" element={<PaginaPadrao />}>
             <Route path="/" element={<Inicio />}/>
             <Route path="/sobremim" element={<SobreMim />}/>
+            <Route path="/posts/:id" element={<Post />} />
          </Route>
         
         <Route path="*" element={<div>Página não encontrada</div>} />
