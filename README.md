@@ -195,4 +195,4 @@ Estudante de Engenharia de Software | Estagiário de Desenvolvimento
 Apaixonado por tecnologia, desenvolvimento de software, dados e automação.
 
 - GitHub: [Meu GitHub](https://github.com/kauanfernandes05)
-- LinkedIn: [Meu LinkedIn](www.linkedin.com/in/kauan-fernandes05)
+- LinkedIn: [Meu LinkedIn](https://www.linkedin.com/in/kauan-fernandes05/)
